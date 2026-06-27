@@ -1,0 +1,74 @@
+:root {
+  --font-family: 'Inter', sans-serif;
+  
+  /* Color Palette - Dark Mode with Neon Accents */
+  --bg-color: #0a0a0a;
+  --bg-surface: #171717;
+  --bg-surface-glass: rgba(23, 23, 23, 0.7);
+  
+  --text-primary: #f5f5f5;
+  --text-secondary: #a3a3a3;
+  
+  --accent-color: #3b82f6; /* Blue */
+  --accent-glow: rgba(59, 130, 246, 0.5);
+  
+  --border-color: #262626;
+
+  /* Spacing */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #60a5fa;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: var(--bg-surface-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+/* Micro-interactions */
+.btn-primary:hover {
+  background-color: #2563eb !important;
+  box-shadow: 0 0 15px var(--accent-glow);
+}
+
+.btn-secondary:hover {
+  background-color: var(--text-primary) !important;
+  color: var(--bg-color) !important;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  border-color: var(--accent-color);
+}
+
