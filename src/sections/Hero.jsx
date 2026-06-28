@@ -1,21 +1,39 @@
 export default function Hero() {
   return (
-    <section id="hero" style={{ padding: 'var(--spacing-xl) 0', minHeight: '80vh', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-      <div className="glass-panel" style={{ padding: 'var(--spacing-xl)', textAlign: 'center', maxWidth: '800px', margin: '0 auto' }}>
-        <h1 style={{ fontSize: '3.5rem', marginBottom: 'var(--spacing-md)', fontWeight: 700 }}>
-          Hi, I'm <span style={{ color: 'var(--accent-color)' }}>[Your Name]</span>
-        </h1>
-        <h2 style={{ fontSize: '2rem', color: 'var(--text-secondary)', marginBottom: 'var(--spacing-lg)', fontWeight: 400 }}>
-          Senior Frontend Developer
-        </h2>
-        <p style={{ fontSize: '1.2rem', marginBottom: 'var(--spacing-lg)', maxWidth: '600px', margin: '0 auto var(--spacing-lg)' }}>
-          I craft high-performance, responsive, and visually stunning web applications with modern technologies.
-        </p>
-        <div style={{ display: 'flex', gap: 'var(--spacing-md)', justifyContent: 'center' }}>
-          <a href="#projects" className="btn-primary" style={{ padding: '0.75rem 1.5rem', background: 'var(--accent-color)', color: '#fff', borderRadius: '8px', fontWeight: 600 }}>View My Work</a>
-          <a href="#contact" className="btn-secondary" style={{ padding: '0.75rem 1.5rem', background: 'transparent', border: '1px solid var(--text-primary)', color: 'var(--text-primary)', borderRadius: '8px', fontWeight: 600 }}>Get In Touch</a>
+    <>
+      <section id="home" className="hero">
+        <div className="hero-copy">
+          <a className="hero-mark" href="#home" aria-label="Home">TG</a>
+          <div className="hero-intro">
+            <p>Hi, I am</p>
+            <h1>Tomasz Gajda</h1>
+            <h2>Front-end Developer / UI Designer</h2>
+            <div className="socials" aria-label="Social links">
+              <a href="mailto:hello@example.com" aria-label="Email">@</a>
+              <a href="https://github.com" aria-label="GitHub">GH</a>
+              <a href="https://linkedin.com" aria-label="LinkedIn">in</a>
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
-  );
+        <div className="hero-visual">
+          <div className="portrait" aria-label="Portrait placeholder">
+            <span>TG</span>
+          </div>
+          <p className="photo-note">This is not my photo,<br />but I dearly hope to<br />get one just like this.</p>
+        </div>
+      </section>
+
+      <section className="berries">
+        <div>
+          <h2>IT BERRIES</h2>
+          <p>
+            Nulla in velit a metus rhoncus tempus. Nulla congue nulla vel sem varius finibus.
+            Sed ornare sit amet lorem sed viverra. In vel urna quis libero viverra facilisis ut ac est.
+          </p>
+          <a href="#about">READ MORE</a>
+        </div>
+        <span className="berries-logo">IT</span>
+      </section>
+    </>
+  )
 }
